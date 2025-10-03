@@ -1,0 +1,233 @@
+/* ===== General Reset ===== */
+body {
+  margin: 0;
+  font-family: "Fira Code", monospace;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===== Header / Hero ===== */
+header {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3rem;
+  color: #38bdf8;
+  text-shadow: 0 0 10px #38bdf8;
+}
+
+header p {
+  margin: 0.5rem 0;
+  font-size: 1.2rem;
+  color: #94a3b8;
+}
+
+header img {
+  margin-top: 1rem;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background: #1e293b;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 2px solid #38bdf8;
+}
+
+nav a {
+  color: #e2e8f0;
+  margin: 0 1rem;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+  text-shadow: 0 0 5px #38bdf8;
+}
+
+/* ===== Typing Effect ===== */
+.typing {
+  display: inline-block;
+  border-right: 2px solid #38bdf8;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 4s steps(30, end), blink 0.75s step-end infinite;
+  font-size: 1.3rem;
+  margin-top: 1rem;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* ===== Sections ===== */
+section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+section h2 {
+  color: #38bdf8;
+  text-shadow: 0 0 10px #38bdf8;
+}
+
+/* ===== Code Box (Skills) ===== */
+.code-box {
+  text-align: left;
+  background: #0a192f;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.code-key {
+  color: #38bdf8;
+}
+
+.code-string {
+  color: #facc15;
+}
+
+.code-func {
+  color: #34d399;
+}
+
+/* ===== Project Cards ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #0a192f;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+.card-header {
+  background: #1e293b;
+  color: #38bdf8;
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.card-body {
+  padding: 1rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* Tags */
+.tags { margin-top: 0.5rem; }
+.tag {
+  display: inline-block;
+  background: #2563eb;
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin: 0.2rem;
+  font-size: 0.8rem;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.5rem;
+  background: #38bdf8;
+  color: #0f172a;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+  box-shadow: 0 0 15px #38bdf8;
+  color: white;
+}
+
+/* ===== Forms (Contact Page) ===== */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin: 1rem 0 0.5rem;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #38bdf8;
+  background: #0a192f;
+  color: #e2e8f0;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0ea5e9;
+  box-shadow: 0 0 15px #38bdf8;
+  color: white;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #1e293b;
+  color: #94a3b8;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top: 2px solid #38bdf8;
+}
